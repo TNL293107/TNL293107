@@ -178,9 +178,9 @@ Browser extension that removes the daily friction of being an FPTU student.
 
 <p>
 <!-- stats:start -->
-<img src="https://img.shields.io/badge/contributions-1181-1F6FEB?style=for-the-badge&labelColor=0D1117" alt="1181 contributions" />
+<img src="https://img.shields.io/badge/contributions-1343-1F6FEB?style=for-the-badge&labelColor=0D1117" alt="1343 contributions" />
 <img src="https://img.shields.io/badge/commits-1075-388BFD?style=for-the-badge&labelColor=0D1117" alt="1075 commits" />
-<img src="https://img.shields.io/badge/pull%20requests-85-58A6FF?style=for-the-badge&labelColor=0D1117" alt="85 pull requests" />
+<img src="https://img.shields.io/badge/pull%20requests-89-58A6FF?style=for-the-badge&labelColor=0D1117" alt="89 pull requests" />
 <img src="https://img.shields.io/badge/repositories-10-79C0FF?style=for-the-badge&labelColor=0D1117" alt="contributed to 10 repositories" />
 <!-- stats:end -->
 </p>
